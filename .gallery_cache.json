@@ -1,0 +1,13 @@
+{
+  "settings": {
+    "medium_max_px": 800,
+    "large_max_px": 1920,
+    "medium_jpeg_quality": 82,
+    "large_jpeg_quality": 85,
+    "alpha_background_color": [
+      255,
+      255,
+      255
+    ]
+  }
+}
